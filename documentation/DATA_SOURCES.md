@@ -1,6 +1,6 @@
 # Data sources and redistribution
 
-Policy and source pages checked 2026-12-25. Original download dates are not known.
+Policy and source pages checked 2026-12-25.
 
 ## EPA environmental monitoring
 
