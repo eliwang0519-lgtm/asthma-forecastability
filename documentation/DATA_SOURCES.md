@@ -37,12 +37,3 @@ The U.S. Copyright Office distinguishes individual facts from protected original
 ## Derived data and figures
 
 The paired synthetic cases are produced by the study's generator and must never be misrepresented as observed daily encounters. The result tables and original figures are generated from those inputs. The code is MIT and original authored figure/text contributions are CC BY 4.0; the underlying data retain their source rights.
-
-## Deposit policy
-
-Zenodo requires depositors to possess appropriate dissemination rights and state the applicable license(s):
-- https://about.zenodo.org/terms/
-- https://about.zenodo.org/policies/
-- https://help.zenodo.org/docs/deposit/describe-records/licenses/
-
-The EPA component is cleared by its published reuse statement. The aggregate annual outcomes have no direct patient-level identifiers; exact MA EPHT provenance/conditions and endpoint must be checked before making the deposit public. The package does not include third-party article PDFs, the copyrighted table presentation, or licensed illustration assets.
