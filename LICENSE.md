@@ -1,6 +1,6 @@
 # License and reuse
 
-Copyright (c) 2026 Aaron Wang, to the extent copyright exists in the original contributions.
+Copyright (c) 2026 Elijah Wang, to the extent copyright exists in the original contributions.
 
 - **Code** in `code/`: MIT license (see `LICENSE-MIT.txt`).
 - **Original figures, text, data organization and original contributions to the derived data:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
