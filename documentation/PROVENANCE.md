@@ -1,0 +1,7 @@
+# Package provenance
+
+The two uploaded final project archives were byte-identical. The final project collection provided two Lag3 CSVs, the numerical analysis and plotting notebooks (with duplicate code cells), the complete original 87-figure suite, and a research overview containing the V4 generator source. The refined four-figure kit supplied the publication figure files, underlying result CSVs, and a previous audit against the rounded overview values.
+
+The Python analysis and plotting scripts preserve the original numerical algorithms while removing Colab upload/download wrappers, redundant notebook copies, terminal display statements, obsolete archive-generation operations, and unused branches/variables. The preparation script reconstructs the disclosed V4 generator from the source appendix and monitoring inputs. It is distinct from the earlier 2013–2023 gamma-multiplier methodology. The actual study chronology, seeds, feature sets, model parameters, and result labels remain unchanged.
+
+Archive contents intentionally exclude redundant national input files, unused pandemic-era environmental records, the original website screenshot, outdated methodology, duplicated notebooks, the long illustrated study guide (replaced by concise methods and reference documentation), and temporary/hidden files. The archived dataset values and supplied figure bytes are retained. The original source screenshot independently corroborates the annual numerical counts but does not fully identify the outcome.

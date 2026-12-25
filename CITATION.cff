@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research package, cite the associated Zenodo record and the original data providers."
+title: "Environmental Risk and the Stochastic Limits of Asthma Forecastability"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Aaron
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - asthma
+  - environmental risk
+  - synthetic data
+  - time series forecasting
+  - Monte Carlo simulation
+  - stochastic predictability
