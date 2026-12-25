@@ -41,4 +41,4 @@ Daily outcomes are simulated; the annual aggregation is exact. The originally su
 
 ## License and citation
 
-Code: MIT. Original figures and documentation: CC BY 4.0. Third-party data retain their original terms; see [LICENSE.md](LICENSE.md). Cite the Zenodo record once published and the original data providers separately.
+Code: MIT. Original figures and documentation: CC BY 4.0. Third-party data retain their original terms; see [LICENSE.md](LICENSE.md).
