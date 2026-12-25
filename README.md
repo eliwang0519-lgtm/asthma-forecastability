@@ -1,8 +1,7 @@
 # Environmental Risk and the Stochastic Limits of Asthma Forecastability
+### Elijah Wang, Acton-Boxborough Regional High School CO30
 
 Suffolk County, Massachusetts, 2013–2019.
-
-**Mock package:** for internal layout and content review only; not the final public deposit.
 
 This repository contains the data, analysis, and figures for a controlled simulation study of asthma forecastability. Historical environmental observations and supplied annual asthma case counts are used to construct paired synthetic daily outcomes. The study compares time-series forecasting methods and estimates conditional stochastic limits. It is not a clinical forecasting validation.
 
