@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this research package, cite the associated Zenodo record and the original data providers."
+message: "If you use this research package, cite the associated Github record and the original data providers."
 title: "Environmental Risk and the Stochastic Limits of Asthma Forecastability"
 type: software
 authors:
